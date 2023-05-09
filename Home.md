@@ -13,11 +13,14 @@ Robotic arm:
 
 TBU
 
-Other equipment:  
+Other equipment:   
+
+TBU
 
 ## Opening hours and location
 
+TBU  
 
-TBU
+
 
 
