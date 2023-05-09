@@ -15,6 +15,9 @@ TBU
 
 Other equipment:  
 
+## Opening hours and location
+
+
 TBU
 
 
