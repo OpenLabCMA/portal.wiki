@@ -19,7 +19,7 @@ __NOTE: The instructions below are provided for PrusaSlicer software, feel free 
 * If you have more than one G-code file on your USB drive press back and select the file from the list.
 * Make sure you have enough filamint
 * Press "PRINT"
-* The printer will figure out the rest.
+* The printer will figure out the rest.  
 __NOTE: Do not remove the USB drive until the printing is finished.__
 
 ## Additional Links  
