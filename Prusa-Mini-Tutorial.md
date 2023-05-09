@@ -1,5 +1,5 @@
 CMA lab is equipped two PrusaMini compact 3D printers suitable for small scale prints.  
-Both printers have already been calibrated. Please contact the lab technician if you feel that they need to be re-calibrated.
+Both printers come pre-calibrated for the ease of use. Please contact the lab technician if you encounter any difficulties or feel that they need to be re-calibrated.
 
 ## Step 1: Preparing the model
 
