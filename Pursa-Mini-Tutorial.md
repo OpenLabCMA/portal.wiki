@@ -1,7 +1,7 @@
 ## Step 1: Preparing the model
 
 
-* NOTE: The instructions below are provided for dedicated Pursa slicer software, feel free to use any other slicer software of choice (as long as you know what you're doing).
+**NOTE: The instructions below are provided for dedicated Pursa slicer software, feel free to use any other slicer software of choice (as long as you know what you're doing).
 
 * Export your model in STL format.  
 * Download and install [Pursa Slicer Software](https://help.prusa3d.com/article/download-prusaslicer_2220).
