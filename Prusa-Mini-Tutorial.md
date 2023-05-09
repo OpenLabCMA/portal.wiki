@@ -1,5 +1,7 @@
 CMA lab is equipped two PrusaMini compact 3D printers suitable for small scale prints.  
-Both printers come pre-calibrated for the ease of use. Please contact the lab technician if you encounter any difficulties or feel that they need to be re-calibrated.
+Both printers come pre-calibrated for the ease of use. Please contact the lab technician if you encounter any technical difficulties.
+
+__ATTENTION: Before you begin make sure you're familiar with the [safety guidlines](https://all3dp.com/2/3d-printing-safety-simply-explained/) regarding the operation of 3D printers__
 
 ## Step 1: Preparing the model
 
@@ -18,9 +20,10 @@ __NOTE: The instructions below are provided for PrusaSlicer software, feel free 
 
 ## Step 2: Printing 
 * Insert the USB drive with the file containing g-code of your project.
-* The printer will automatically display the most recent model on your USB drive along with the printing time and the required filament length.
-* If you have more than one G-code file on your USB drive press back and select the file from the list.
-* Make sure you have enough filamint
+* Navigate to the "PRINT" menu using the rotary knob and select the menu by pressing on it.
+* Select the g-code file from the list
+* The printer will display the selected model along with the printing time and the filament length required.
+* Make sure you have enough filament
 * Press "PRINT"
 * The printer will figure out the rest.  
 __NOTE: Do not remove the USB drive until the printing is finished.__
