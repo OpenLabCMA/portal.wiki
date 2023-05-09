@@ -5,8 +5,8 @@ This wiki page is created and supported by the CMA students and faculty with the
 At the moment CMA students are free to use any of the following equipment:  
 
 3D Printers:
-1. 2X [Pursa Mini ](https://github.com/alakouzmin/cma-3d-wiki/wiki/Pursa-Mini)
-2. [Creality 3D Printmill](https://github.com/alakouzmin/cma-3d-wiki/wiki/Creality-CR-30-3D-Printmill)  
+1. 2X [Pursa Mini ](https://github.com/alakouzmin/cma-3d-wiki/wiki/Pursa-Mini-Tutorial)
+2. [Creality 3D Printmill](https://github.com/alakouzmin/cma-3d-wiki/wiki/Creality-CR-30-3D-Printmill-Tutorial)  
 
 Robotic arm:  
 
