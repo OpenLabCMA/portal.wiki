@@ -10,10 +10,10 @@ __ATTENTION: Before you begin make sure you're familiar with the [safety guideli
 __NOTE: The instructions below are provided for the dedicated Creality Slicer software, feel free to use your g-code generation software of choice (as long as you know what you're doing).__
 1. Export your 3D model in STL format.
 2. Download and install [Creality Slicer ](https://www.creality.com/pages/download-cr-10-smart-pro).
-3. Import your model.
-4. If needed adjust the scale, position and orientation of your model
-5. Choose the printing quality and infill density.
-6. If needed tweak the brim and support settings.
+3. In the printer configuration menu select "Creality CR-10" from the list
+4. Import your model.
+5. If needed adjust the scale, position and orientation of your model
+6. Choose the printing quality and infill density.
 7. Press "Slice now" to convert the model to G-code.
 8. Press "Export G-code" and transfer the resulting file to your SD card.
 
