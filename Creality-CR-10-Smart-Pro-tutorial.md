@@ -28,7 +28,7 @@ __NOTE: Creality CR-10 is designed to work with the filament diameter of 1.75 mm
 5. Press the ▶️ button.
 6. The printer will figure out the rest.
 
-__NOTE: Do not remove the SD card until the printing is finished.__  
+__NOTE: Do not remove SD card until the printing is finished.__  
  
 7. Remove your 3D print with a scraper tool.
 
