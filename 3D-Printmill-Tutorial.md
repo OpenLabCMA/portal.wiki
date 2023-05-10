@@ -36,4 +36,4 @@ __NOTE: Do not remove SD card until the printing is finished.__
 
 ## Additional Links
 
-[CR-30 Instruction Manual (ENG)](https://img.staticdj.com/543cc0fea15932a8fb9414a116c87ec1.pdf)
+[CR-30 Instruction Manual (ENG/中)](https://img.staticdj.com/543cc0fea15932a8fb9414a116c87ec1.pdf)
