@@ -19,6 +19,7 @@ __NOTE: The instructions below are provided for PrusaSlicer software, feel free 
 * Press "Export G-code" and transfer the resulting file to your USB Drive.
 
 ## Step 2: Printing 
+__NOTE: Prusa mini is designed to work with the filament diameter of 1.75 mm, make sure the correct filament is loaded before your print.__  
 * Insert the USB drive with the file containing g-code of your project.
 * Navigate to the "PRINT" menu using the rotary knob and select the menu by pressing on it.
 * Select the g-code file from the list
