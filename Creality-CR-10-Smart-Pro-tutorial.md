@@ -22,15 +22,15 @@ __NOTE: The instructions below are provided for the dedicated Creality Slicer so
 __NOTE: Creality CR-10 is designed to work with the filament diameter of 1.75 mm, make sure the correct filament is loaded before you print.__
 
 1. Make sure you have enough filament for the print.
-2.Insert the SD card with the file containing g-code of your project.
+2. Insert the SD card with the file containing g-code of your project.
 3. Navigate to the "PRINT" menu using the touchscreen.
 4. Select the g-code file from the list
 5. Press the ▶️ button.
 6. The printer will figure out the rest.
 
-__NOTE: Do not remove the SD card until the printing is finished.__
-
-    Remove your 3D print with a scraper tool.
+__NOTE: Do not remove the SD card until the printing is finished.__  
+ 
+7. Remove your 3D print with a scraper tool.
 
 ## Additional Links
 
