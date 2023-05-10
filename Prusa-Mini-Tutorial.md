@@ -25,8 +25,9 @@ __NOTE: Prusa mini is designed to work with the filament diameter of 1.75 mm, ma
 3. Select the g-code file from the list
 4. The printer will display the selected model along with the printing time and the filament length required.
 5. Make sure you have enough filament
-6 Press "PRINT"
+6. Press "PRINT"
 7. The printer will figure out the rest.  
+
 __NOTE: Do not remove the USB drive until the printing is finished.__
 
 8. Remove your 3D print with a scraper tool. 
