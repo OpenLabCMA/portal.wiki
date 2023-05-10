@@ -31,5 +31,5 @@ __NOTE: Do not remove the USB drive until the printing is finished.__
 
 ## Additional Links  
 [Prusa Slicer documentation](https://help.prusa3d.com/article/general-info_1910)  
-[Download Prusa Mini Handbook (pdf)](https://cdn.prusa3d.com/downloads/manual/prusa3d_manual_mini_en.pdf)  
+[Download Prusa Mini Handbook (ENG)](https://cdn.prusa3d.com/downloads/manual/prusa3d_manual_mini_en.pdf)  
 
