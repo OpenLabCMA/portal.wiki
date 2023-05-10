@@ -11,17 +11,13 @@ At the moment CMA students are free to use any of the following equipment:
 2. 2X [Creality CR-10 Smart Pro](https://github.com/alakouzmin/cma-lab/wiki/Creality-CR-10-Smart-Pro-tutorial)
 3. [Creality 3D Printmill](https://github.com/alakouzmin/cma-lab/wiki/Creality-CR-30-3D-Printmill-Tutorial)  
 
-Robotic arm:  
-
-TBU
-
-Other equipment:   
-
-[Mayku Formbox Vacuum Mold](https://github.com/alakouzmin/cma-lab/wiki/Vacuum-mold-tutorial)
+Other equipment:  
+1. [Mayku Formbox Vacuum Mold](https://github.com/alakouzmin/cma-lab/wiki/Vacuum-mold-tutorial)
+2. Dobot CR5 Robotic arm
 
 ## Opening hours and location
 
-TBU  
+TBA
 
 
 
