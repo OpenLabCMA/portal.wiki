@@ -34,4 +34,4 @@ __NOTE: Do not remove SD card until the printing is finished.__
 
 ## Additional Links
 
-[CR-10 Instruction Manual (ENG)](https://img.staticdj.com/ca5fb42b69161057857c4741fcaef163.pdf)
+[CR-10 User Manual (ENG)](https://img.staticdj.com/ca5fb42b69161057857c4741fcaef163.pdf)
