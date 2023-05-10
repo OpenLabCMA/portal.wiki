@@ -2,6 +2,8 @@
 
 ##  Introduction
 This wiki page is created and supported by the CMA students and faculty with the goal of guiding you through the use of our facilities.
+
+## List of equipment
 At the moment CMA students are free to use any of the following equipment:  
 
 3D Printers:
