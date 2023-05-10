@@ -15,7 +15,7 @@ TBU
 
 Other equipment:   
 
-Mayku Formbox Vacuum Mold 
+[Mayku Formbox Vacuum Mold](https://github.com/alakouzmin/cma-lab/wiki/Vacuum-mold-tutorial)
 
 ## Opening hours and location
 
