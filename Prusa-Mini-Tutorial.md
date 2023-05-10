@@ -1,7 +1,7 @@
 CMA lab is equipped two PrusaMini compact 3D printers suitable for small scale prints.  
 Both printers come pre-calibrated for the ease of use. Please contact the lab technician if you encounter any technical difficulties.
 
-__ATTENTION: Before you begin make sure you're familiar with the [safety guidlines](https://all3dp.com/2/3d-printing-safety-simply-explained/) regarding the operation of 3D printers__
+__ATTENTION: Before you begin make sure you're familiar with the [safety guidelines](https://all3dp.com/2/3d-printing-safety-simply-explained/) regarding the operation of 3D printers__
 
 ## Step 1: Preparing the model
 
