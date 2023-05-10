@@ -9,7 +9,7 @@ __ATTENTION: Before you begin make sure you're familiar with the [safety guidlin
 __NOTE: The instructions below are provided for PrusaSlicer software, feel free to use your g-code generation software of choice (as long as you know what you're doing).__
 
 * Export your 3D model in STL format.  
-* Download and install [PrusaSlicer Software](https://help.prusa3d.com/article/download-prusaslicer_2220).
+* Download and install [PrusaSlicer Software](https://www.prusa3d.com/page/prusaslicer_424/).
 * Select the Prusa Mini preset in the configuration window.
 * Import your model.
 * If needed adjust the scale, position and orientation of your model 
