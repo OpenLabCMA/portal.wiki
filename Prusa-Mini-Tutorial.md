@@ -8,26 +8,28 @@ __ATTENTION: Before you begin make sure you're familiar with the [safety guidlin
 
 __NOTE: The instructions below are provided for PrusaSlicer software, feel free to use your g-code generation software of choice (as long as you know what you're doing).__
 
-* Export your 3D model in STL format.  
-* Download and install [PrusaSlicer Software](https://www.prusa3d.com/page/prusaslicer_424/).
-* Select the Prusa Mini preset in the configuration window.
-* Import your model.
-* If needed adjust the scale, position and orientation of your model 
-* Choose the printing quality and infill density.
-* If needed tweak the brim and support settings.
-* Press "Slice now" to convert the model to G-code.
-* Press "Export G-code" and transfer the resulting file to your USB Drive.
+1. Export your 3D model in STL format.  
+2. Download and install [PrusaSlicer Software](https://www.prusa3d.com/page/prusaslicer_424/).
+3. Select the Prusa Mini preset in the configuration window.
+4. Import your model.
+5. If needed adjust the scale, position and orientation of your model 
+6. Choose the printing quality and infill density.
+7. If needed tweak the brim and support settings.
+8. Press "Slice now" to convert the model to G-code.
+9. Press "Export G-code" and transfer the resulting file to your USB Drive.
 
 ## Step 2: Printing 
 __NOTE: Prusa mini is designed to work with the filament diameter of 1.75 mm, make sure the correct filament is loaded before your print.__  
-* Insert the USB drive with the file containing g-code of your project.
-* Navigate to the "PRINT" menu using the rotary knob and select the menu by pressing on it.
-* Select the g-code file from the list
-* The printer will display the selected model along with the printing time and the filament length required.
-* Make sure you have enough filament
-* Press "PRINT"
-* The printer will figure out the rest.  
+1. Insert the USB drive with the file containing g-code of your project.
+2. Navigate to the "PRINT" menu using the rotary knob and select the menu by pressing on it.
+3. Select the g-code file from the list
+4. The printer will display the selected model along with the printing time and the filament length required.
+5. Make sure you have enough filament
+6 Press "PRINT"
+7. The printer will figure out the rest.  
 __NOTE: Do not remove the USB drive until the printing is finished.__
+
+8. Remove your 3D print with a scraper tool. 
 
 ## Additional Links  
 [Prusa Slicer documentation](https://help.prusa3d.com/article/general-info_1910)  
