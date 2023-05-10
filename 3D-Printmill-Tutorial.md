@@ -4,7 +4,7 @@ This page provides a quickstart guide to operating the Creality CR-30 3D PrintMi
 CMA lab is equipped with a Creality CR-30 3DPrintMill conveyor belt printer suitable for continuous fabrication of medium scale objects.
 3D printer has been pre-calibrated for the ease of use. Please contact the lab technician if you encounter any technical difficulties.
 
-__ATTENTION: Before you begin make sure you're familiar with the [safety guidlines](https://all3dp.com/2/3d-printing-safety-simply-explained/) regarding the operation of 3D printers__  
+__ATTENTION: Before you begin make sure you're familiar with the [safety guidelines](https://all3dp.com/2/3d-printing-safety-simply-explained/) regarding the operation of 3D printers__  
 
 ## Step 1: Preparing the model
 
