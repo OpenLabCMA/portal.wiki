@@ -6,20 +6,21 @@ This wiki page is created and supported by the CMA students and faculty with the
 ## Facilities
 At the moment CMA students are free to use any of the following equipment:  
 
-Fabrication Station:
+### Fabrication Station:
 
-3D Printers:
+#### 3D Printers:
 1. 2X [Prusa Mini](https://github.com/alakouzmin/cma-lab/wiki/Prusa-Mini-Tutorial)
 2. [Creality CR-10 Smart Pro](https://github.com/alakouzmin/cma-lab/wiki/Creality-CR-10-Smart-Pro-tutorial)
 3. [Mayku Formbox Vacuum Mold](https://github.com/alakouzmin/cma-lab/wiki/Vacuum-mold-tutorial)
 
-Electronics Station:
+### Electronics Station:
+
 1. 2X Soldering stations
 2. Bench power supply 
 3. Scopes
 4. Multimeters
 
-Textile station:
+### Textile station:
 
 Sewing Machines:
 1. 3X Buttefly JD1080Q
