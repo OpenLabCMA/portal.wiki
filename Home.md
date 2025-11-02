@@ -11,8 +11,7 @@ Fabrication Station:
 3D Printers:
 1. 2X [Prusa Mini](https://github.com/alakouzmin/cma-lab/wiki/Prusa-Mini-Tutorial)
 2. [Creality CR-10 Smart Pro](https://github.com/alakouzmin/cma-lab/wiki/Creality-CR-10-Smart-Pro-tutorial)
-<!-- 3. [Creality 3D Printmill](https://github.com/alakouzmin/cma-lab/wiki/Creality-CR-30-3D-Printmill-Tutorial)  -->
-3. [Mayku Formbox Vacuum Mold](https://github.com/alakouzmin/cma-lab/wiki/Vacuum-mold-tutorial)
+<!-- 3. [Creality 3D Printmill](https://github.com/alakouzmin/cma-lab/wiki/Creality-CR-30-3D-Printmill-Tutorial)  --> 3. [Mayku Formbox Vacuum Mold](https://github.com/alakouzmin/cma-lab/wiki/Vacuum-mold-tutorial)
 
 Electronics Station:
 1. 2X Soldering stations
