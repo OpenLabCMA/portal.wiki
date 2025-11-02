@@ -19,14 +19,17 @@ At the moment CMA students are free to use any of the following equipment:
 2. Bench power supply 
 3. Scopes
 4. Multimeters
+5. TBA
 
 ### Textile station:
 
-Sewing Machines:
+#### Sewing Machines:
 1. 3X Buttefly JD1080Q
+2. TBA
 
-Embroidery Machines:
+#### Embroidery Machines:
 1. Feiyue FY650
+2. TBA
 
 
 ## Opening hours and location
