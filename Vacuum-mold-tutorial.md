@@ -1,1 +1,0 @@
-This is a tutorial for Makyu Formbox Vacuum Mold
