@@ -11,6 +11,7 @@ At the moment CMA students are free to use any of the following equipment:
 #### 3D Printers:
 1. 2X [Prusa Mini](https://github.com/alakouzmin/cma-lab/wiki/Prusa-Mini-Tutorial)
 <!--- 2. [Creality CR-10 Smart Pro](https://github.com/alakouzmin/cma-lab/wiki/Creality-CR-10-Smart-Pro-tutorial) --->
+2. 2X Bambu Lab P2S 
 
 #### Other equipment
 1. [Mayku Formbox Vacuum Mold](https://github.com/alakouzmin/cma-lab/wiki/Vacuum-mold-tutorial)
@@ -19,8 +20,8 @@ At the moment CMA students are free to use any of the following equipment:
 
 1. 2x Soldering stations
 2. 2x Bench power supply 
-3. 
-4. 2xMultimeter/Scope
+3. 2x Multimeter/Scope
+4. 6x Multimeter
 5. Misc tools
 
 ### Textile station:
@@ -30,8 +31,8 @@ At the moment CMA students are free to use any of the following equipment:
 2. JUKI NX-7
 
 #### Embroidery Machines:
-1. Feiyue FY650
-2. Brother 
+1. 2x Feiyue FY650
+2. 2x Brother V3LE
 
 ### Audio-visual:
 1. 4x BOE 49inch OLED exhibition display
