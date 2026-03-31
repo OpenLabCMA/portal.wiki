@@ -1,7 +1,7 @@
-# **Welcome to the CMA Lab Wiki page!**
+# **Welcome to the OpenLab Wiki page!**
 
 ##  Introduction
-This wiki page is created and supported by the CMA students and faculty with the goal of guiding you through the use of our facilities. Here you can find manuals and video tutorials to help you get 
+This wiki page is created and supported by the OpenLab staff with the goal of guiding you through the use of our facilities. Here you can find manuals and video tutorials to help you get 
 
 ## Facilities
 At the moment OpenLab users are free to use any of the following equipment:  
