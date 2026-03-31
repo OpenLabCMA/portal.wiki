@@ -1,4 +1,4 @@
-Welcome to the CMA Lab Wiki page!
+# **Welcome to the CMA Lab Wiki page!**
 
 ##  Introduction
 This wiki page is created and supported by the CMA students and faculty with the goal of guiding you through the use of our facilities.
