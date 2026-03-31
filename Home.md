@@ -24,7 +24,7 @@ At the moment OpenLab users are free to use any of the following equipment:
 ### Electronics Station:
 
 1. 2x [Soldering stations](https://github.com/OpenLabCMA/cma-openlab/wiki/Soldering-Manual)
-2. 2x Bench power supply 
+2. 2x Regulated power supply 
 3. 2x Multimeter/Scope
 4. 5x Multimeter
 5. Misc tools (wire cutters, wire strippers, tweezers)
