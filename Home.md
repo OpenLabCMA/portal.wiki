@@ -37,11 +37,11 @@ At the moment OpenLab users are free to use any of the following equipment:
 
 #### Sewing Machines:
 1. 3X Buttefly JD1080Q
-2. JUKI NX-7
+2. [JUKI NX-7](https://github.com/OpenLabCMA/portal/wiki/JUKI-NX%E2%80%907-Tutorial-(WIP))  
 
 #### Embroidery Machines:
 1. 2x Feiyue FY650
-2. 2x Brother V3LE
+2. [2x Brother V3LE](https://github.com/OpenLabCMA/portal/wiki/Brother-V3LE-Tutorial-(WIP))  
 
 #### Specialized:
 1. Babylock Victory Serger
