@@ -1,1 +1,1 @@
-Coming soon!
+[User Manual ENG](https://download.brother.com/welcome/doch000972/882_d80_d82_om03en.pdf)
