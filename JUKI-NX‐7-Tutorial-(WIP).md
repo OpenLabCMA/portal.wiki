@@ -1,1 +1,1 @@
-Coming soon!
+[User Manual ENG](https://www.juki.co.jp/household_en/hsm/pdf/HZL-NX7_EN_manual.pdf)
