@@ -1,1 +1,2 @@
-Coming soon
+[User Manual ENG](https://download.website.xin/contents/sitefiles3608/18040229/files/116791..pdf?response-content-disposition=inline%3Bfilename%3DWPS-APS%2Bseries%2BDC%2Bpower%2Bsupply%2Bmanual%2Bin%2Bmultiple%2Blanguages.pdf&auth_key=1775127876-9496a71ef8024730863cda094dbf741a-0-2cff1d5551e760c84221a9ff6340726a)  
+[使用说明](https://download.website.xin/contents/sitefiles3608/18040229/files/116787..pdf?response-content-disposition=inline%3Bfilename%3DWPS-APS%25e7%25b3%25bb%25e5%2588%2597%25e8%25af%25b4%25e6%2598%258e%25e4%25b9%25a6---%25e4%25b8%25ad%25e6%2596%2587%25e7%2589%2588.pdf&auth_key=1775127830-65136082acb641df9eb1375710e6fcdf-0-ef9fb61ae7af6f2718b8c2142414bcc4)
