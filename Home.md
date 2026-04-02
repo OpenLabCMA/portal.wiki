@@ -19,7 +19,7 @@ At the moment OpenLab users are free to use any of the following equipment:
 3. Small toolkits
 4. Cutting mats
 6. Rulers
-5. [Mayku Formbox Vacuum Mold](https://github.com/alakouzmin/cma-lab/wiki/Vacuum-mold-tutorial)
+5. Mayku Formbox Vacuum Mold
 
 ### Electronics Station:
 
@@ -54,7 +54,7 @@ At the moment OpenLab users are free to use any of the following equipment:
 4. Assorted fabrics
 
 ### Audio-visual:
-1. 4x BOE 49inch OLED exhibition display
+1. 4x BOE 49inch OLED exhibition display (with a remote)
 2. 2x Wheeled Screens
 
 ### Other
